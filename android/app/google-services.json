@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "697163153506",
+    "project_id": "trip-expense-sharing",
+    "storage_bucket": "trip-expense-sharing.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:697163153506:android:576cbf048e342df1fbd13b",
+        "android_client_info": {
+          "package_name": "com.example.trip_expense_sharing"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCplZ24_SFlOAbvXiig5LqXQ5Or0jBZXU4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
